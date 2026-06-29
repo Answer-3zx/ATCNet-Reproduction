@@ -12,3 +12,6 @@ env/
 /runs/
 /wandb/
 
+/reproduction/data/
+/reproduction/artifacts/
+/reproduction/runs/
