@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+.env
+.venv/
+env/
+
+/data/
+/datasets/
+/artifacts/
+/runs/
+/wandb/
+
